@@ -912,12 +912,15 @@ body.opened #music{opacity:1;transform:none;pointer-events:auto}
 <script>setTimeout(function(){var l=document.getElementById('loader');if(l){l.classList.add('done');}document.body.classList.add('ready');},3500);</script>
 <noscript><style>
 #loader{display:none!important}
-#bookStage{display:none!important}
 html.locked,body.locked{overflow:auto!important;height:auto!important}
 .rv{opacity:1!important;transform:none!important;filter:none!important}
 #nameG:before{content:"Britto Baby"}
 #nameB:before{content:"Aleena Sojan"}
 #amp{opacity:1!important}
+#bookStage{animation:wxStage .9s ease 1.9s forwards}
+@keyframes wxStage{to{opacity:0;transform:scale(2.1) translateY(1%);visibility:hidden;pointer-events:none}}
+#book .cover{animation:wxCover 1.05s cubic-bezier(.58,.02,.24,1) .5s forwards}
+@keyframes wxCover{to{transform:rotateY(-158deg)}}
 </style></noscript>
 <!-- ══════════ book ══════════ -->
 <div id="bookStage" aria-hidden="true">
